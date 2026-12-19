@@ -18,3 +18,14 @@ Thumbs.db
 .idea/
 .vscode/
 
+[Dd]esktop.ini
+$Recycle.Bin/
+.vscode/
+.idea/
+
+ehthumbs.db
+*.lnk              
+*.cab *.msi *.msp
+*.o
+*.obj
+*.exe
