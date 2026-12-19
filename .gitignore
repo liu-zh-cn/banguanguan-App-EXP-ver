@@ -29,3 +29,4 @@ ehthumbs.db
 *.o
 *.obj
 *.exe
+android/build/
