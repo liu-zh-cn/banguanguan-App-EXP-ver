@@ -217,6 +217,7 @@ npx expo export --platform ios --output-dir dist-ios
 ## 许可证
 
 本仓库沿用根目录 [LICENSE](LICENSE) 的 GNU GPL v3；原小程序代码为 MIT 许可，与本项目 GPL v3 兼容。
+
  Copyright (C) 2026 刘睦辰
 
  This program is free software: you can redistribute it and/or modify
